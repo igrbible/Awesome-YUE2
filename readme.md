@@ -96,7 +96,7 @@ The official resources come first in their section; everything else is sorted al
 - [ComfyUI-YuE2 (ScryptHunter)](https://github.com/ScryptHunter/ComfyUI-YuE2) - Dependency-safe fork of the piscesbody pack for current ComfyUI and Transformers.
 - [Comfyui-YuE2-T8](https://github.com/T8mars/Comfyui-YuE2-T8) - Bilingual node pack with a one-click Windows bundle and its own model repository.
 - [Plenio Music Production System](https://github.com/jplenio/Plenio-Music-Production-System) - ComfyUI extension that takes a song or cover from a brief to a mastered track, with a notation editor and a player.
-- [YuE2-ComfyUI](https://github.com/pytraveler/YuE2-ComfyUI) - Nodes with a piano-roll score editor, Edit Track (retake, cut, move or extend parts of a song) and covers from audio or MIDI.
+- [YuE2-ComfyUI](https://github.com/pytraveler/YuE2-ComfyUI) - Nodes with a piano-roll score editor, Edit Track (retake, cut, move or extend parts of a song) and covers from audio or MIDI. Supports YuE2-RS-FTW-4.6B BF16 and both YuE2-VAE-RS x3 decoders (v1 and v2).
 
 ## Installers and Launchers
 
