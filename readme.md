@@ -100,6 +100,7 @@ The official resources come first in their section; everything else is sorted al
 
 ## Installers and Launchers
 
+- [Run-Ruach-Studio-on-RunPod](https://github.com/rico-hariara/Run-Ruach-Studio-on-RunPod) - One-command installer and launcher for Ruach Studio on a RunPod GPU Pod, with persistent storage and the web UI through RunPod's proxy.
 - [yue2-colab-studio](https://github.com/Openclaw-Metis/yue2-colab-studio) - Unofficial Gradio studio for running YuE2 on a Google Colab L4.
 - [yue2-groove-pinokio](https://github.com/deadjoe/yue2-groove-pinokio) - Pinokio launcher for YUE2 // GROOVE.
 - [yue2-kit](https://github.com/IronWolve/yue2-kit) - Install kit on yue2.cpp with a studio page, LoRAs and VAEs.
