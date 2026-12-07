@@ -26,7 +26,7 @@ Open an issue or a pull request when a link is dead, a project has been archived
 
 ## Entries by the maintainers
 
-This list is maintained by the authors of Ruach Studio. Our own projects follow the same rules as everyone else's, sit in their alphabetical place, and end their description with a note that we made them. If you think one of them does not belong, open an issue.
+This list is maintained by the authors of Ruach Studio. Our own projects follow the same rules as everyone else's and end their description with a note that we made them. Our weights (fine-tunes, models, decoders and LoRAs) are gathered in their own section, sorted alphabetically there; our tools sit in their alphabetical place in the other sections. If you think one of them does not belong, open an issue.
 
 ## Checks
 

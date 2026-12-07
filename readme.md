@@ -16,6 +16,7 @@ The official resources come first in their section; everything else is sorted al
 - [DAW and Mobile](#daw-and-mobile)
 - [ComfyUI](#comfyui)
 - [Installers and Launchers](#installers-and-launchers)
+- [Ruach Studio's Fine-Tunes, Models, Decoders and LoRAs](#ruach-studios-fine-tunes-models-decoders-and-loras)
 - [Fine-Tunes and Merges](#fine-tunes-and-merges)
 - [LoRAs and Adapters](#loras-and-adapters)
 - [VAEs and Decoders](#vaes-and-decoders)
@@ -106,14 +107,24 @@ The official resources come first in their section; everything else is sorted al
 - [yue2-kit](https://github.com/IronWolve/yue2-kit) - Install kit on yue2.cpp with a studio page, LoRAs and VAEs.
 - [yue2-mlx.pinokio](https://github.com/Rdx-ai-art/yue2-mlx.pinokio) - Mac-only Pinokio app with native MLX inference.
 
-## Fine-Tunes and Merges
+## Ruach Studio's Fine-Tunes, Models, Decoders and LoRAs
 
+The weights made by this list's maintainers, gathered in one place. They follow the same rules as every other entry.
+
+- [Ruach Studio LoRAs](https://huggingface.co/goldhub/Ruach_Studio_LoRAs) - Adapters for instruments YuE2 plays weakly or not at all, such as the shofar and the duduk, and for voice types. Made by this list's maintainers.
+- [Ruach Studio Models v2](https://huggingface.co/goldhub/Ruach_Studio_Models_v2) - Everything Ruach Studio installs and runs with, laid out as its own folders: YuE2-3B and its decoders in GGUF, the score's transcribers, Whisper, the stems' models and the LoRA Trainer's base, each file under its authors' licence and checked by SHA-256. Made by this list's maintainers.
 - [YuE2-3B-Ruach_Studio-IRA-Merge](https://huggingface.co/goldhub/YuE2-3B-Ruach_Studio-IRA-Merge) - YuE2-3B with two community LoRAs folded into the weights (Instrumental and Real Audio by Mothersuperior), plus variants that also fold in monsterovich's epic-trailer and industrial-rock adapters. Made by this list's maintainers.
 - [YuE2-RS-Finetunes](https://huggingface.co/goldhub/YuE2-RS-Finetunes) - Full fine-tunes of both halves of YuE2-3B on about 1,800 hours of music, released as merges in GGUF, safetensors and ComfyUI formats. Made by this list's maintainers.
+- [YuE2-RS-FTW-4.6B](https://huggingface.co/goldhub/YuE2-RS-FTW-4.6B) - YuE2-3B grown in depth from 28 to 38 layers (4.64 B parameters) without losing an original weight and trained further, in BF16 safetensors and GGUF for Ruach Studio, ComfyUI and the command line, with YuE2-VAE-RS-x3 v2 as its recommended decoder. Made by this list's maintainers.
+- [YuE2-RS-FTW-4.6B Ring](https://huggingface.co/spaces/goldhub/YuE2-RS-FTW-4.6B-Ring) - Listening page of YuE2-RS-FTW-4.6B with three takes for each of twenty style prompts and lyrics in nine languages. Made by this list's maintainers.
+- [YuE2-VAE-RS-x3](https://huggingface.co/goldhub/YuE2-VAE-RS-x3) - Drop-in decoders for YuE2-Vae (the same latents in, the same 48 kHz stereo out) trained to lower its 100 Hz ripple and its 6 and 12 kHz seams, in float32 safetensors and GGUF: v1 for the RS fine-tunes, v2 gentler in the highs and recommended with YuE2-RS-FTW-4.6B. Made by this list's maintainers.
+
+## Fine-Tunes and Merges
+
+- [OpenBeats-1](https://huggingface.co/OpenModel-Labs/OpenBeats-1) - YuE2-3B with an acoustic-branch LoRA merged into the weights, its architecture, score interface and inference unchanged.
 
 ## LoRAs and Adapters
 
-- [Ruach Studio LoRAs](https://huggingface.co/goldhub/Ruach_Studio_LoRAs) - Adapters for instruments YuE2 plays weakly or not at all, such as the shofar and the duduk, and for voice types. Made by this list's maintainers.
 - [yue2-1980s-eurodisco-lora](https://huggingface.co/jamespetts/yue2-1980s-eurodisco-lora) - CC0 renderer adapter for 1980s Eurodisco production.
 - [yue2-1980s-italo-disco-lora](https://huggingface.co/jamespetts/yue2-1980s-italo-disco-lora) - CC0 renderer adapter for Italo disco, trained only on CC0 songs.
 - [yue2-1980s-two-tone-ska-lora](https://huggingface.co/jamespetts/yue2-1980s-two-tone-ska-lora) - CC0 renderer adapter for early-1980s British two-tone ska.
@@ -131,7 +142,6 @@ The official resources come first in their section; everything else is sorted al
 - [YuE2-Vae](https://huggingface.co/m-a-p/YuE2-Vae) - The official audio VAE that turns the latents into 48 kHz stereo.
 - [YuE2-Vae-legacy](https://huggingface.co/m-a-p/YuE2-Vae-legacy) - The earlier official decoder release, with the same encoder and architecture.
 - [YuE2-Vae-merge-0.666](https://huggingface.co/Mothersuperior/YuE2-Vae-merge-0.666) - Linear weight merge of the two official decoders (0.666 and 0.334).
-- [YuE2-VAE-RS-x3](https://huggingface.co/goldhub/YuE2-VAE-RS-x3) - Drop-in decoder for YuE2-Vae (the same latents in, the same 48 kHz stereo out) trained to lower its 100 Hz ripple and its 6 and 12 kHz seams, float32. Made by this list's maintainers.
 
 ## Converted and Quantized Weights
 
